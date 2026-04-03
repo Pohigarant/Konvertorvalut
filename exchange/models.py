@@ -13,8 +13,8 @@ class Currency(models.Model):
         return self.code
 
 class ExchangeRate(models.Model):
-    base_currency = models.ForeignKey(Currency, on_delete=models.CASCADE,verbose_name="Исходная валюта")
-    target_currency = models.ForeignKey(Currency, on_delete=models.CASCADE,verbose_name="Целевая валюта")
+    base_currency = models.ForeignKey(Currency, on_delete=models.CASCADE,verbose_name="Исходная валюта", related_name="base_currency")
+    target_currency = models.ForeignKey(Currency, on_delete=models.CASCADE,verbose_name="Целевая валюта", related_name="target_currency")
     rate = models.DecimalField(max_digits = 10, decimal_places = 2, verbose_name="Курс")
 
     class Meta:

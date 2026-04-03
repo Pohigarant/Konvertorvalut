@@ -1,17 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="3dc4d91e-e377-4dca-ade1-85922a8affd8" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/exchange/serializers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/exchange/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/konvertor.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/konvertor.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="3dc4d91e-e377-4dca-ade1-85922a8affd8" name="Changes" comment="создание приложения конвертор">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/exchange/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/exchange/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/konvertor/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/konvertor/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/konvertor/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/konvertor/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exchange/serializers.py" beforeDir="false" afterPath="$PROJECT_DIR$/exchange/serializers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exchange/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/exchange/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exchange/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/exchange/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,20 +31,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Django Server.konvertor.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "git-widget-placeholder": "main",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="konvertor" type="Python.DjangoServer" factoryName="Django server">
       <module name="konvertor" />
@@ -58,6 +54,7 @@
       <option name="PARENT_ENVS" value="true" />
       <envs>
         <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="konvertor.settings" />
       </envs>
       <option name="SDK_HOME" value="" />
       <option name="WORKING_DIRECTORY" value="" />
@@ -95,7 +92,20 @@
       <workItem from="1774933897812" duration="6923000" />
       <workItem from="1774949148322" duration="20000" />
       <workItem from="1774952174526" duration="764000" />
+      <workItem from="1774958052877" duration="508000" />
+      <workItem from="1774958783338" duration="4000" />
+      <workItem from="1775141209536" duration="5000" />
+      <workItem from="1775141294051" duration="4550000" />
     </task>
+    <task id="LOCAL-00001" summary="создание приложения конвертор">
+      <option name="closed" value="true" />
+      <created>1774958083256</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1774958083256</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -111,5 +121,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="создание приложения конвертор" />
+    <option name="LAST_COMMIT_MESSAGE" value="создание приложения конвертор" />
   </component>
 </project>
